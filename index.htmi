@@ -1,0 +1,42 @@
+html>
+    <head>
+        <title>Чебуречная Ретро</title>
+    </head>
+    <body>
+        <header>
+            <h1 style="background-color:red; text-align:center">Чебуречная Ретро</h1>
+        </header>
+        <main>
+            <p>В нашей чебуречной вы можете перекусить у нас есть выбор на любой вкус</p>
+            <p style="text-align:center">
+                <img src="https://learn.algoritmika.org/uploads/student/70178167/692ef95f13c02.jpg" style="border:2px solid gold"/>
+            </p>
+            <table style="border:1px solid red;">
+        <tr>
+            <td style="border:1px solid red;">название</td>
+            <td style="border:1px solid red;">цена</td>
+        </tr>
+        <tr>
+            <td style="border:1px solid red;">Чебр.свинина</td>
+            <td style="border:1px solid red;">126 рублей</td>
+        </tr>
+        <tr>
+            <td style="border:1px solid red;">Чебр.ветчина и сыр</td>
+            <td style="border:1px solid red;">134 рубля</td>
+        </tr>
+        
+        <tr>
+            <td style="border:1px solid red;">Чебр.сыр помидор</td>
+            <td style="border:1px solid red;">130 рублей</td>
+        </tr>
+        
+    </table>
+    <br/>
+    <p style="text-align:center"> 
+       <img src="https://learn.algoritmika.org/uploads/student/70178167/692efe5f7c66c.jpg"/></p>
+        </main>
+        <footer style="background-color:red">
+            <p><b style="color:white">Наш адрес:</b> Волгодонск,ул.Ленина 30</p>
+        </footer>
+    </body>
+</html>
